@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" width="960" height="150" role="img" aria-label="Toolkit: C++, Python, JavaScript, HTML and CSS, Git, GitHub">
+<g transform="translate(0 0)">
+<rect x="0.5" y="0.5" width="149" height="149" rx="16" fill="#0F172A" stroke="#263449"/>
+<rect x="47" y="20" width="56" height="56" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
+<g transform="translate(49 22)" fill="none" stroke="#38BDF8" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M26 7L42.5 16.5V35.5L26 45L9.5 35.5V16.5Z"/><path d="M24 21.2A6 6 0 1 0 24 30.8"/><path d="M30.5 23.8v4.4M28.3 26h4.4M36.2 23.8v4.4M34 26h4.4" stroke-width="2"/></g>
+<text x="75" y="104" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">C++</text>
+<text x="75" y="125" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">OOP and DSA</text>
+</g>
+<g transform="translate(162 0)">
+<rect x="0.5" y="0.5" width="149" height="149" rx="16" fill="#0F172A" stroke="#263449"/>
+<rect x="47" y="20" width="56" height="56" rx="15" fill="#FACC15" fill-opacity="0.12" stroke="#FACC15" stroke-opacity="0.4"/>
+<g transform="translate(49 22)" fill="none" stroke="#FACC15" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="9" width="21" height="21" rx="7"/><rect x="21" y="22" width="21" height="21" rx="7"/><circle cx="18" cy="16" r="1.8" fill="#FACC15" stroke="none"/><circle cx="34" cy="36" r="1.8" fill="#FACC15" stroke="none"/></g>
+<text x="75" y="104" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">Python</text>
+<text x="75" y="125" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">AI and ML basics</text>
+</g>
+<g transform="translate(324 0)">
+<rect x="0.5" y="0.5" width="149" height="149" rx="16" fill="#0F172A" stroke="#263449"/>
+<rect x="47" y="20" width="56" height="56" rx="15" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.4"/>
+<g transform="translate(49 22)" fill="none" stroke="#FB923C" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11c-4.5 0-5.5 2-5.5 5.5v3c0 2-1.5 3.5-4 3.5 2.500 0 4 1.500 4 3.500v3c0 3.500 1 5.500 5.500 5.500"/><path d="M32 11c4.5 0 5.500 2 5.500 5.500v3c0 2 1.500 3.500 4 3.500-2.500 0-4 1.500-4 3.500v3c0 3.500-1 5.500-5.500 5.500"/><circle cx="26" cy="26" r="1.8" fill="#FB923C" stroke="none"/></g>
+<text x="75" y="104" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">JavaScript</text>
+<text x="75" y="125" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">Extensions</text>
+</g>
+<g transform="translate(486 0)">
+<rect x="0.5" y="0.5" width="149" height="149" rx="16" fill="#0F172A" stroke="#263449"/>
+<rect x="47" y="20" width="56" height="56" rx="15" fill="#F472B6" fill-opacity="0.12" stroke="#F472B6" stroke-opacity="0.4"/>
+<g transform="translate(49 22)" fill="none" stroke="#F472B6" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M17 16L8 26l9 10"/><path d="M35 16l9 10-9 10"/><path d="M29.500 12L22.500 40"/></g>
+<text x="75" y="104" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">HTML / CSS</text>
+<text x="75" y="125" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">Web interfaces</text>
+</g>
+<g transform="translate(648 0)">
+<rect x="0.5" y="0.5" width="149" height="149" rx="16" fill="#0F172A" stroke="#263449"/>
+<rect x="47" y="20" width="56" height="56" rx="15" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.4"/>
+<g transform="translate(49 22)" fill="none" stroke="#F87171" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="12" r="3.500"/><circle cx="17" cy="40" r="3.500"/><circle cx="37" cy="20" r="3.500"/><path d="M17 15.500v21M37 23.500v1.500c0 6-20 4-20 11"/></g>
+<text x="75" y="104" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">Git</text>
+<text x="75" y="125" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">Version control</text>
+</g>
+<g transform="translate(810 0)">
+<rect x="0.5" y="0.5" width="149" height="149" rx="16" fill="#0F172A" stroke="#263449"/>
+<rect x="47" y="20" width="56" height="56" rx="15" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
+<g transform="translate(49 22)" fill="none" stroke="#A78BFA" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="27" r="4.500"/><circle cx="26" cy="9.500" r="3.500"/><circle cx="10.500" cy="38" r="3.500"/><circle cx="41.500" cy="38" r="3.500"/><path d="M26 13v9.500M13.500 36l8.500-5.500M38.500 36L30 30.500"/></g>
+<text x="75" y="104" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">GitHub</text>
+<text x="75" y="125" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#94A3B8" text-anchor="middle">Collaboration</text>
+</g>
+</svg>
