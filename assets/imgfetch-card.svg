@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="960" height="190" role="img" aria-label="ImgFetch, an image downloader for Chrome and Edge">
 <defs>
-<radialGradient id="gl" cx="0.9" cy="0.1" r="0.7"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.28"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
 <linearGradient id="bm-bg" x1="8" y1="0" x2="120" y2="128" gradientUnits="userSpaceOnUse">
 <stop offset="0" stop-color="#8b7ff7"/>
 <stop offset="0.55" stop-color="#6a5cf2"/>
@@ -17,19 +16,10 @@
 </radialGradient>
 <clipPath id="bm-base"><rect x="0" y="0" width="128" height="98"/></clipPath>
 </defs>
-<rect x="0.5" y="0.5" width="959" height="189" rx="20" fill="#0F172A" stroke="#334155"/>
-<rect x="0.5" y="0.5" width="959" height="189" rx="20" fill="url(#gl)"/>
-<g transform="translate(44 48) scale(0.734375)">
-<rect width="128" height="128" rx="30" fill="url(#bm-bg)"/>
-<rect width="128" height="128" rx="30" fill="url(#bm-shine)"/>
-<rect x="0.75" y="0.75" width="126.5" height="126.5" rx="29.25" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
-<circle cx="91" cy="40" r="17" fill="url(#bm-halo)"/>
-<circle cx="91" cy="40" r="8.5" fill="#ffffff"/>
-<g clip-path="url(#bm-base)" stroke-linejoin="round" stroke-width="7">
-<path d="M56 104 L86 62 L114 104 Z" fill="#cdc8ff" stroke="#cdc8ff"/>
-<path d="M14 104 L50 50 L86 104 Z" fill="#ffffff" stroke="#ffffff"/>
-</g></g>
-<text x="168" y="80" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="800" fill="#F1F5F9" letter-spacing="-0.5">ImgFetch</text>
+<rect x="0.5" y="0.5" width="959" height="189" rx="16" fill="#0F172A" stroke="#263449"/>
+<rect x="24" y="1.5" width="912" height="1" rx="0.5" fill="#FFFFFF" opacity="0.06"/>
+<g transform="translate(44 48) scale(0.734375)"><rect width="128" height="128" rx="30" fill="url(#bm-bg)"/><rect width="128" height="128" rx="30" fill="url(#bm-shine)"/><rect x="0.75" y="0.75" width="126.5" height="126.5" rx="29.25" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/><circle cx="91" cy="40" r="17" fill="url(#bm-halo)"/><circle cx="91" cy="40" r="8.5" fill="#ffffff"/><g clip-path="url(#bm-base)" stroke-linejoin="round" stroke-width="7"><path d="M56 104 L86 62 L114 104 Z" fill="#cdc8ff" stroke="#cdc8ff"/><path d="M14 104 L50 50 L86 104 Z" fill="#ffffff" stroke="#ffffff"/></g></g>
+<text x="168" y="80" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="600" fill="#F1F5F9" letter-spacing="-0.5">ImgFetch</text>
 <text x="168" y="112" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#94A3B8">A practical image downloader for Chrome and Edge.</text>
-<g transform="translate(168 132)"><rect x="0.5" y="0.5" width="106" height="30" rx="15" fill="#1E1B05" stroke="#854D0E"/><text x="53.0" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#FDE047" text-anchor="middle">JavaScript</text><rect x="118.5" y="0.5" width="92" height="30" rx="15" fill="#0C1A2E" stroke="#1D4ED8"/><text x="164.0" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#93C5FD" text-anchor="middle">Chrome</text><rect x="222.5" y="0.5" width="76" height="30" rx="15" fill="#0B2230" stroke="#0E7490"/><text x="260.0" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#67E8F9" text-anchor="middle">Edge</text><rect x="310.5" y="0.5" width="112" height="30" rx="15" fill="#052E16" stroke="#15803D"/><text x="366.5" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#86EFAC" text-anchor="middle">Open Source</text></g>
+<g transform="translate(168 132)"><rect x="0.5" y="0.5" width="106" height="30" rx="15" fill="#1E1B05" stroke="#854D0E"/><text x="53.0" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#FDE047" text-anchor="middle">JavaScript</text><rect x="118.5" y="0.5" width="92" height="30" rx="15" fill="#0C1A2E" stroke="#1D4ED8"/><text x="164.0" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#93C5FD" text-anchor="middle">Chrome</text><rect x="222.5" y="0.5" width="76" height="30" rx="15" fill="#0B2230" stroke="#0E7490"/><text x="260.0" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#67E8F9" text-anchor="middle">Edge</text><rect x="310.5" y="0.5" width="112" height="30" rx="15" fill="#052E16" stroke="#15803D"/><text x="366.5" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#86EFAC" text-anchor="middle">Open Source</text><rect x="434.5" y="0.5" width="76" height="30" rx="15" fill="#0C1A2E" stroke="#1D4ED8"/><text x="472.5" y="20" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#93C5FD" text-anchor="middle">v1.2.0</text></g>
 </svg>

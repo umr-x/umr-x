@@ -32,21 +32,21 @@
 
 ## About
 
-I'm **Muhammad Umar**, a Software Engineering undergraduate building a strong foundation in **C++, Python, and core engineering fundamentals**.
+I'm **Muhammad Umar**, a Software Engineering undergraduate building a strong foundation in C++, Python, and core engineering fundamentals.
 
-I learn by building. I turn ideas into small, practical tools that solve real problems and can be shared with others. My long-term direction is software engineering, with a growing interest in **AI and Machine Learning**, and I'm looking for opportunities to learn from experienced engineers through real projects. I publish my open-source work under **Stillware**, the organization I created for privacy-first software.
+I learn by building, turning ideas into small, practical tools that solve real problems and can be shared with others. My long-term direction is software engineering, with a growing interest in AI and Machine Learning. I'm looking for opportunities to learn from experienced engineers through real projects. I publish my open-source work under **Stillware**, the organization I created for privacy-first software.
 
 ---
 
 ## Toolkit
 
 <div align="center">
-<img src="assets/tech-stack.svg" width="100%" alt="Toolkit: C++, Python, JavaScript, HTML and CSS, Git, GitHub">
+<img src="assets/tech-stack.svg" width="100%" alt="Toolkit: C++, Python, JavaScript, HTML, CSS, VS Code, Antigravity, Node.js, Git, GitHub, Claude">
 </div>
 
 ---
 
-## Featured Project
+## Featured project
 
 <div align="center">
 <a href="https://github.com/stillware/ImgFetch"><img src="assets/imgfetch-card.svg" width="100%" alt="ImgFetch, an image downloader for Chrome and Edge"></a>
@@ -58,7 +58,7 @@ I learn by building. I turn ideas into small, practical tools that solve real pr
 
 **What it does**
 
-- Saves images in the best quality that really exists. Never upscales.
+- Saves images in the best quality that actually exists. Never upscales.
 - Scans webpages and downloads selected images one by one or as a ZIP.
 - Captures screenshots (Visible, Area, Element, Full page) with a built-in editor.
 - Converts images while saving: PNG, JPG, WebP, AVIF, GIF, SVG, BMP.
@@ -89,7 +89,7 @@ I learn by building. I turn ideas into small, practical tools that solve real pr
 
 <sub>Published under <a href="https://github.com/stillware">Stillware</a>, my open-source organization. Version 1.2.0 is out now.</sub>
 
-<sub>More projects will be added as they reach a useful, documented release.</sub>
+<sub>I'll add more projects as they reach a useful, documented release.</sub>
 
 </div>
 
@@ -106,7 +106,7 @@ I learn by building. I turn ideas into small, practical tools that solve real pr
 
 ---
 
-## How I Work
+## How I work
 
 <div align="center">
 <img src="assets/how-i-work.svg" width="100%" alt="How I work: Learn, Build, Share, Improve">

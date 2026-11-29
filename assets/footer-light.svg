@@ -2,15 +2,16 @@
   <defs>
     <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0D9488" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="0.5" stop-color="#0D9488"/>
       <stop offset="1" stop-color="#0D9488" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="b" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="0" stop-color="#E2E8F0" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#E2E8F0" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect y="0" width="1200" height="120" fill="url(#b)"/>
   <rect y="0" width="1200" height="2" fill="url(#a)"/>
-  <path d="M0 80 C200 40 400 110 600 70 C800 30 1000 100 1200 60 V120 H0Z" fill="#7C3AED" opacity="0.06"/>
+  <path d="M0 88 C200 52 400 116 600 78 C800 40 1000 106 1200 68 V120 H0Z" fill="#94A3B8" opacity="0.08"/>
+  <path d="M0 80 C200 40 400 110 600 70 C800 30 1000 100 1200 60 V120 H0Z" fill="#94A3B8" opacity="0.12"/>
 </svg>
