@@ -34,7 +34,7 @@
 
 I'm **Muhammad Umar**, a Software Engineering undergraduate building a strong foundation in **C++, Python, and core engineering fundamentals**.
 
-I learn by building. I turn ideas into small, practical tools that solve real problems and can be shared with others. My long-term direction is software engineering, with a growing interest in **AI and Machine Learning**, and I'm looking for opportunities to learn from experienced engineers through real projects.
+I learn by building. I turn ideas into small, practical tools that solve real problems and can be shared with others. My long-term direction is software engineering, with a growing interest in **AI and Machine Learning**, and I'm looking for opportunities to learn from experienced engineers through real projects. I publish my open-source work under **Stillware**, the organization I created for privacy-first software.
 
 ---
 
@@ -49,7 +49,7 @@ I learn by building. I turn ideas into small, practical tools that solve real pr
 ## Featured Project
 
 <div align="center">
-<a href="https://github.com/umr-x/ImgFetch"><img src="assets/imgfetch-card.svg" width="100%" alt="ImgFetch, an image downloader for Chrome and Edge"></a>
+<a href="https://github.com/stillware/ImgFetch"><img src="assets/imgfetch-card.svg" width="100%" alt="ImgFetch, an image downloader for Chrome and Edge"></a>
 </div>
 
 <table>
@@ -58,10 +58,10 @@ I learn by building. I turn ideas into small, practical tools that solve real pr
 
 **What it does**
 
-- Downloads images in the best available quality.
-- Scans webpages for downloadable images.
-- Captures screenshots with the extension.
-- Puts image-saving actions one click away.
+- Saves images in the best quality that really exists. Never upscales.
+- Scans webpages and downloads selected images one by one or as a ZIP.
+- Captures screenshots (Visible, Area, Element, Full page) with a built-in editor.
+- Converts images while saving: PNG, JPG, WebP, AVIF, GIF, SVG, BMP.
 
 </td>
 <td width="50%" valign="top">
@@ -71,7 +71,7 @@ I learn by building. I turn ideas into small, practical tools that solve real pr
 - Simple, practical workflows.
 - No account required.
 - Privacy-conscious design.
-- Open development and documentation.
+- Free and open source (GPL-3.0).
 
 </td>
 </tr>
@@ -79,7 +79,15 @@ I learn by building. I turn ideas into small, practical tools that solve real pr
 
 <div align="center">
 
-<a href="https://github.com/umr-x/ImgFetch"><img src="assets/btn-github.svg" height="44" alt="View ImgFetch on GitHub"></a>
+<a href="https://github.com/stillware/ImgFetch"><img src="assets/btn-github.svg" height="44" alt="View ImgFetch on GitHub"></a>
+
+<br>
+
+<a href="https://stillware.github.io/ImgFetch/">Landing page</a> &nbsp;·&nbsp;
+<a href="https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea">Edge Add-ons</a> &nbsp;·&nbsp;
+<a href="https://github.com/stillware/ImgFetch/releases">Releases</a>
+
+<sub>Published under <a href="https://github.com/stillware">Stillware</a>, my open-source organization. Version 1.2.0 is out now.</sub>
 
 <sub>More projects will be added as they reach a useful, documented release.</sub>
 
