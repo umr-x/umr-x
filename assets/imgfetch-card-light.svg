@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 300" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1600" height="300" rx="24" fill="#FAF7F2"/>
+<rect x="70" y="70" width="160" height="160" rx="36" fill="#1E4D3B"/>
+<path d="M100 190 L145 130 L175 165 L195 140 L215 190 Z" fill="#FFFFFF" opacity="0.92"/>
+<circle cx="195" cy="112" r="14" fill="#FFFFFF" opacity="0.92"/>
+<text x="280" y="138" font-size="54" font-weight="700" fill="#1A1D21">ImgFetch</text>
+<text x="280" y="182" font-size="24" fill="#6E675C">A practical image downloader for Chrome and Edge.</text>
+<rect x="280" y="212" width="134" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="347.0" y="235" text-anchor="middle" font-size="15" fill="#6E675C">JavaScript</text><rect x="426" y="212" width="98" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="475.0" y="235" text-anchor="middle" font-size="15" fill="#6E675C">Chrome</text><rect x="536" y="212" width="80" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="576.0" y="235" text-anchor="middle" font-size="15" fill="#6E675C">Edge</text><rect x="628" y="212" width="143" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="699.5" y="235" text-anchor="middle" font-size="15" fill="#6E675C">Open Source</text><rect x="783" y="212" width="107" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="836.5" y="235" text-anchor="middle" font-size="15" fill="#6E675C">GPL-3.0</text>
+</svg>

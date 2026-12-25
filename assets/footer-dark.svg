@@ -1,17 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" aria-hidden="true">
-  <defs>
-    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#2DD4BF"/>
-      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1E293B" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#1E293B" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect y="0" width="1200" height="120" fill="url(#b)"/>
-  <rect y="0" width="1200" height="2" fill="url(#a)"/>
-  <path d="M0 88 C200 52 400 116 600 78 C800 40 1000 106 1200 68 V120 H0Z" fill="#64748B" opacity="0.07"/>
-  <path d="M0 80 C200 40 400 110 600 70 C800 30 1000 100 1200 60 V120 H0Z" fill="#64748B" opacity="0.10"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 140" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1600" height="140" rx="24" fill="#232323"/>
+<line x1="700" y1="38" x2="900" y2="38" stroke="#C47A4A" stroke-width="4"/>
+<text x="800" y="84" text-anchor="middle" font-size="24" font-weight="600" fill="#F5EFE6">Muhammad Umar</text>
+<text x="800" y="114" text-anchor="middle" font-size="17" fill="#B8AEA0">Open-source work published as Stillware</text>
 </svg>

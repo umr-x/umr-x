@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Muhammad Umar, Software Engineering Undergraduate" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner-light.svg" width="100%" alt="Muhammad Umar, Software Engineering Undergraduate"></picture>
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/umrx"><img src="assets/icon-linkedin.png" height="28" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/umrx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icon-linkedin-light.svg"><img src="assets/icon-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
 &nbsp;&nbsp;
-<a href="https://github.com/umr-x"><img src="assets/icon-github.png" height="28" alt="GitHub"></a>
+<a href="https://github.com/umr-x"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icon-github-light.svg"><img src="assets/icon-github-light.svg" height="40" alt="GitHub"></picture></a>
 &nbsp;&nbsp;
-<a href="mailto:umarxdev@outlook.com"><img src="assets/icon-email.png" height="28" alt="Email"></a>
+<a href="mailto:umarxdev@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icon-email-light.svg"><img src="assets/icon-email-light.svg" height="40" alt="Email"></picture></a>
 
 <br><br>
 
@@ -47,20 +47,7 @@ My work goes the other way. I am a Software Engineering undergraduate, my studie
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/OOP-334155?style=for-the-badge" alt="Object-Oriented Programming">
-<img src="https://img.shields.io/badge/DSA-334155?style=for-the-badge" alt="Data Structures and Algorithms">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-
-<br>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tech-stack-light.svg"><img src="assets/tech-stack-light.svg" width="100%" alt="Toolkit: C++, OOP, DSA, Python, JavaScript, HTML5, CSS3, Node.js, Git, GitHub, VS Code"></picture>
 
 </div>
 
@@ -69,7 +56,7 @@ My work goes the other way. I am a Software Engineering undergraduate, my studie
 ## Featured project
 
 <div align="center">
-<a href="https://github.com/stillware/ImgFetch"><img src="assets/imgfetch-card.svg" width="100%" alt="ImgFetch, an image downloader for Chrome and Edge"></a>
+<a href="https://github.com/stillware/ImgFetch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/imgfetch-card-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/imgfetch-card-light.svg"><img src="assets/imgfetch-card-light.svg" width="100%" alt="ImgFetch, an image downloader for Chrome and Edge"></picture></a>
 </div>
 
 <table>
@@ -100,7 +87,7 @@ My work goes the other way. I am a Software Engineering undergraduate, my studie
 
 <div align="center">
 
-<a href="https://github.com/stillware/ImgFetch"><img src="assets/btn-github.svg" height="44" alt="View ImgFetch on GitHub"></a>
+<a href="https://github.com/stillware/ImgFetch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/icon-github-light.svg"><img src="assets/icon-github-light.svg" height="40" alt="View ImgFetch on GitHub"></picture></a>
 
 <br>
 
@@ -129,7 +116,7 @@ My work goes the other way. I am a Software Engineering undergraduate, my studie
 ## How I work
 
 <div align="center">
-<img src="assets/how-i-work.svg" width="100%" alt="How I work: Learn, Build, Share, Improve">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-i-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/how-i-work-light.svg"><img src="assets/how-i-work-light.svg" width="100%" alt="How I work: Learn, Build, Share, Improve"></picture>
 </div>
 
 - Work starts as an issue, moves to a branch, and merges through a pull request.
@@ -140,11 +127,7 @@ My work goes the other way. I am a Software Engineering undergraduate, my studie
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer-dark.svg" alt="" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-light.svg" width="100%" alt="Muhammad Umar, open-source work published as Stillware"></picture>
 
 
 </div>

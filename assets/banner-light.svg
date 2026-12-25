@@ -1,34 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Muhammad Umar, Software Engineering Undergraduate">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#EEF2FF"/></linearGradient>
-<linearGradient id="bm-bg" x1="8" y1="0" x2="120" y2="128" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#8b7ff7"/>
-<stop offset="0.55" stop-color="#6a5cf2"/>
-<stop offset="1" stop-color="#4a3fd1"/>
-</linearGradient>
-<radialGradient id="bm-shine" cx="0.28" cy="0.1" r="0.75">
-<stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
-<stop offset="0.55" stop-color="#ffffff" stop-opacity="0.06"/>
-<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-</radialGradient>
-<radialGradient id="bm-halo" cx="0.5" cy="0.5" r="0.5">
-<stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
-<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-</radialGradient>
-<clipPath id="bm-base"><rect x="0" y="0" width="128" height="98"/></clipPath>
-</defs>
-<rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-<rect x="0" y="0" width="1200" height="2" fill="#2DD4BF" opacity="0.6"/>
-<rect x="0.5" y="0.5" width="1199" height="299" rx="15.5" fill="none" stroke="#CBD5E1"/>
-<text x="80" y="140" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="72" font-weight="600" fill="#0F172A" letter-spacing="-1">Muhammad Umar</text>
-<rect x="80" y="160" width="110" height="4" rx="2" fill="#2DD4BF"/>
-<text x="80" y="204" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" letter-spacing="2" font-weight="600" fill="#0F766E">Software Engineering Undergraduate</text>
-<text x="80" y="244" font-family="-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" fill="#475569">C++  ·  Python  ·  AI/ML  ·  Browser tools</text>
-<g transform="translate(788 44)">
-<rect width="352" height="212" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
-<rect x="1" y="1" width="350" height="1" rx="0.5" fill="#FFFFFF" opacity="0.06"/>
-<circle cx="22" cy="20" r="5" fill="#CBD5E1"/><circle cx="40" cy="20" r="5" fill="#CBD5E1"/><circle cx="58" cy="20" r="5" fill="#CBD5E1"/>
-<g transform="translate(312 10) scale(0.15625)"><rect width="128" height="128" rx="30" fill="url(#bm-bg)"/><rect width="128" height="128" rx="30" fill="url(#bm-shine)"/><rect x="0.75" y="0.75" width="126.5" height="126.5" rx="29.25" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/><circle cx="91" cy="40" r="17" fill="url(#bm-halo)"/><circle cx="91" cy="40" r="8.5" fill="#ffffff"/><g clip-path="url(#bm-base)" stroke-linejoin="round" stroke-width="7"><path d="M56 104 L86 62 L114 104 Z" fill="#cdc8ff" stroke="#cdc8ff"/><path d="M14 104 L50 50 L86 104 Z" fill="#ffffff" stroke="#ffffff"/></g></g>
-<g transform="translate(26 62)" font-family="ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace" font-size="16"><text x="0" y="0" xml:space="preserve"><tspan fill="#6D28D9">const&#160;</tspan><tspan fill="#0369A1">umar</tspan><tspan fill="#64748B">&#160;=&#160;{</tspan></text><text x="0" y="26" xml:space="preserve"><tspan fill="#0369A1">&#160;&#160;role:&#160;</tspan><tspan fill="#B45309">"SE&#160;undergrad"</tspan><tspan fill="#64748B">,</tspan></text><text x="0" y="52" xml:space="preserve"><tspan fill="#0369A1">&#160;&#160;stack:&#160;</tspan><tspan fill="#B45309">["C++",&#160;"Python"]</tspan><tspan fill="#64748B">,</tspan></text><text x="0" y="78" xml:space="preserve"><tspan fill="#0369A1">&#160;&#160;learning:&#160;</tspan><tspan fill="#B45309">"AI/ML"</tspan><tspan fill="#64748B">,</tspan></text><text x="0" y="104" xml:space="preserve"><tspan fill="#0369A1">&#160;&#160;building:&#160;</tspan><tspan fill="#B45309">"ImgFetch"</tspan><tspan fill="#64748B">,</tspan></text><text x="0" y="130" xml:space="preserve"><tspan fill="#64748B">};</tspan></text><rect x="24" y="115" width="9" height="18" rx="1" fill="#2DD4BF"/></g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1600" height="500" rx="24" fill="#FAF7F2"/>
+<rect x="0" y="0" width="1600" height="6" fill="#1E4D3B"/>
+<text x="80" y="128" font-size="64" font-weight="700" fill="#1A1D21">Muhammad Umar</text>
+<text x="80" y="176" font-size="27" font-weight="600" fill="#1E4D3B">Software Engineering Undergraduate</text>
+<line x1="80" y1="204" x2="150" y2="204" stroke="#1E4D3B" stroke-width="4"/>
+<text x="80" y="258" font-size="23" fill="#6E675C">Websites, web products, browser extensions</text>
+<text x="80" y="292" font-size="23" fill="#6E675C">and automation, built with care for the person using them.</text>
+<rect x="80" y="386" width="71" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="115.5" y="409" text-anchor="middle" font-size="15" fill="#6E675C">C++</text><rect x="163" y="386" width="71" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="198.5" y="409" text-anchor="middle" font-size="15" fill="#6E675C">OOP</text><rect x="246" y="386" width="71" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="281.5" y="409" text-anchor="middle" font-size="15" fill="#6E675C">DSA</text><rect x="329" y="386" width="98" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="378.0" y="409" text-anchor="middle" font-size="15" fill="#6E675C">Python</text><rect x="439" y="386" width="134" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="506.0" y="409" text-anchor="middle" font-size="15" fill="#6E675C">JavaScript</text><rect x="585" y="386" width="80" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="625.0" y="409" text-anchor="middle" font-size="15" fill="#6E675C">HTML</text><rect x="677" y="386" width="71" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="712.5" y="409" text-anchor="middle" font-size="15" fill="#6E675C">CSS</text><rect x="760" y="386" width="71" height="36" rx="18" fill="#F1EBE0" stroke="#E3DCD0"/><text x="795.5" y="409" text-anchor="middle" font-size="15" fill="#6E675C">Git</text>
+<rect x="1096" y="76" width="408" height="348" rx="18" fill="#FFFFFF" stroke="#E3DCD0"/>
+<text x="1136" y="112" font-size="14" letter-spacing="3" fill="#1E4D3B">CONNECT</text>
+<g transform="translate(1136,130) scale(0.0586)"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" fill="#1A1D21"/></g><text x="1192" y="148" font-size="19" font-weight="600" fill="#1A1D21">LinkedIn</text><text x="1192" y="174" font-size="16" fill="#6E675C">in/umrx</text><line x1="1136" y1="200" x2="1464" y2="200" stroke="#E3DCD0"/><g transform="translate(1136,222) scale(0.0586)"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" fill="#1A1D21"/></g><text x="1192" y="240" font-size="19" font-weight="600" fill="#1A1D21">GitHub</text><text x="1192" y="266" font-size="16" fill="#6E675C">umr-x</text><line x1="1136" y1="292" x2="1464" y2="292" stroke="#E3DCD0"/><g transform="translate(1136,314) scale(0.0586)"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z" fill="#1A1D21"/></g><text x="1192" y="332" font-size="19" font-weight="600" fill="#1A1D21">Email</text><text x="1192" y="358" font-size="16" fill="#6E675C">umarxdev@outlook.com</text>
 </svg>
