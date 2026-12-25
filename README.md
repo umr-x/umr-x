@@ -1,22 +1,14 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Muhammad Umar, Software Engineering Undergraduate" width="100%">
-</picture>
-
-<br>
-
-<a href="https://www.linkedin.com/in/umrx"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-&nbsp;
-<a href="https://linktr.ee/umr.se"><img src="assets/btn-linktree.svg" height="44" alt="All links"></a>
-&nbsp;
-<a href="mailto:umarxdev@outlook.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
+<img src="assets/banner.png" alt="Muhammad Umar, Software Engineering Undergraduate" width="100%">
 
 <br><br>
 
-<img src="assets/status.svg" height="40" alt="Open to internships and research opportunities">
+<a href="https://www.linkedin.com/in/umrx"><img src="assets/icon-linkedin.png" height="28" alt="LinkedIn"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/umr-x"><img src="assets/icon-github.png" height="28" alt="GitHub"></a>
+&nbsp;&nbsp;
+<a href="mailto:umarxdev@outlook.com"><img src="assets/icon-email.png" height="28" alt="Email"></a>
 
 <br><br>
 
@@ -120,7 +112,6 @@ My work goes the other way. I am a Software Engineering undergraduate, my studie
 
 </div>
 
-**Also in development:** a free invoice generator that runs in the browser, with invoices created and downloaded as PDF on the user's own device. [Live preview](https://invoicegenerator.umrcode.workers.dev)
 
 ---
 
@@ -155,6 +146,5 @@ My work goes the other way. I am a Software Engineering undergraduate, my studie
   <img src="assets/footer-dark.svg" alt="" width="100%">
 </picture>
 
-<sub>Software, built quietly.</sub>
 
 </div>
