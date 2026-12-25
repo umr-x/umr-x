@@ -34,7 +34,7 @@
 
 I'm **Muhammad Umar**, a Software Engineering undergraduate building a strong foundation in C++, Python, and core engineering fundamentals.
 
-I learn by building, turning ideas into small, practical tools that solve real problems and can be shared with others. My long-term direction is software engineering, with a growing interest in AI and Machine Learning. I'm looking for opportunities to learn from experienced engineers through real projects. I publish my open-source work under **Stillware**, the organization I created for privacy-first software.
+I learn by building, turning ideas into small, practical tools that solve real problems and can be shared with others. My long-term direction is software engineering, with a growing interest in AI and Machine Learning. I'm looking for opportunities to learn from experienced engineers through real projects. I publish my open-source work under **Stillware**, the organization I created for privacy-first software. My current flagship project, **ImgFetch**, is published on Microsoft Edge Add-ons and GitHub Releases.
 
 ---
 
@@ -62,6 +62,7 @@ I learn by building, turning ideas into small, practical tools that solve real p
 - Scans webpages and downloads selected images one by one or as a ZIP.
 - Captures screenshots (Visible, Area, Element, Full page) with a built-in editor.
 - Converts images while saving: PNG, JPG, WebP, AVIF, GIF, SVG, BMP.
+- Interface in 21 locales covering 19 languages, including right-to-left Arabic.
 
 </td>
 <td width="50%" valign="top">
@@ -70,7 +71,7 @@ I learn by building, turning ideas into small, practical tools that solve real p
 
 - Simple, practical workflows.
 - No account required.
-- Privacy-conscious design.
+- Privacy-conscious design: everything runs locally, no tracking.
 - Free and open source (GPL-3.0).
 
 </td>
@@ -87,7 +88,7 @@ I learn by building, turning ideas into small, practical tools that solve real p
 <a href="https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea">Edge Add-ons</a> &nbsp;·&nbsp;
 <a href="https://github.com/stillware/ImgFetch/releases">Releases</a>
 
-<sub>Published under <a href="https://github.com/stillware">Stillware</a>, my open-source organization. Version 1.2.0 is out now.</sub>
+<sub>Published under <a href="https://github.com/stillware">Stillware</a>, my open-source organization. ImgFetch is live on Microsoft Edge Add-ons and GitHub Releases; Chrome installs from the GitHub release package for now.</sub>
 
 <sub>I'll add more projects as they reach a useful, documented release.</sub>
 
