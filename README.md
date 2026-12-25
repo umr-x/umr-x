@@ -1,128 +1,78 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Muhammad Umar, Software Engineering Undergraduate" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-light.svg" alt="Muhammad Umar. Software, built quietly." width="100%">
 </picture>
 
-<br>
+[Areas of work](#01--areas-of-work) · [Selected work](#02--selected-work) · [How I work](#03--how-i-work) · [Toolkit](#04--toolkit) · [Background](#05--background)
 
-<a href="https://www.linkedin.com/in/umrx"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-&nbsp;
-<a href="https://linktr.ee/umr.se"><img src="assets/btn-linktree.svg" height="44" alt="All links"></a>
-&nbsp;
-<a href="mailto:umarxdev@outlook.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
+## Most software asks for too much.
 
-<br><br>
+An account for a simple job. Tracking inside a free tool. A paid tier for a basic feature. My work goes the other way: websites, web products, browser tools and automation that respect the person using them and ask for as little as possible.
 
-<img src="assets/status.svg" height="40" alt="Open to internships and research opportunities">
-
-<br><br>
-
-<a href="#about">About</a> &nbsp;·&nbsp;
-<a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
-<a href="#featured-project">Project</a> &nbsp;·&nbsp;
-<a href="#focus">Focus</a> &nbsp;·&nbsp;
-<a href="#how-i-work">How I Work</a>
-
-</div>
+I am a Software Engineering undergraduate at Government College University Faisalabad, based in Mian Channu, Pakistan. I publish my open-source work as [Stillware](https://github.com/stillware).
 
 ---
 
-## About
+## 01 — Areas of work
 
-I'm **Muhammad Umar**, a Software Engineering undergraduate building a strong foundation in C++, Python, and core engineering fundamentals.
+**Websites.** Designed and built around the content, the brand and the goal, with whatever the requirement calls for.
 
-I learn by building, turning ideas into small, practical tools that solve real problems and can be shared with others. My long-term direction is software engineering, with a growing interest in AI and Machine Learning. I'm looking for opportunities to learn from experienced engineers through real projects. I publish my open-source work under **Stillware**, the organization I created for privacy-first software. My current flagship project, **ImgFetch**, is published on Microsoft Edge Add-ons and GitHub Releases.
+**Web products and SaaS.** Complete web-based products, shaped around the problem they solve and the people who use them.
 
----
+**Browser extensions.** Extensions built for real work inside the browser, from a small utility to a full product.
 
-## Toolkit
-
-<div align="center">
-<img src="assets/tech-stack.svg" width="100%" alt="Toolkit: C++, Python, JavaScript, HTML, CSS, VS Code, Antigravity, Node.js, Git, GitHub, Claude">
-</div>
+**Tools, scripts and bots.** Automation around a process, so repetitive work runs itself.
 
 ---
 
-## Featured project
+## 02 — Selected work
 
-<div align="center">
-<a href="https://github.com/stillware/ImgFetch"><img src="assets/imgfetch-card.svg" width="100%" alt="ImgFetch, an image downloader for Chrome and Edge"></a>
-</div>
+### ImgFetch
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A free image downloader and screenshot extension for Chrome and Edge. It saves images at the best quality that actually exists and never upscales, scans a page for images to download one by one or as a ZIP, captures screenshots with a built-in editor, and converts formats while saving. Everything runs locally on the user's device, in 21 locales covering 19 languages, including right-to-left Arabic.
 
-**What it does**
+| | |
+|:--|:--|
+| **Role** | Design, development, documentation, release |
+| **Status** | Published on Microsoft Edge Add-ons and GitHub Releases. Chrome installs from the GitHub release package for now. |
+| **License** | Free and open source, GPL-3.0 |
+| **Links** | [Landing page](https://stillware.github.io/ImgFetch/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea) · [Source code](https://github.com/stillware/ImgFetch) |
 
-- Saves images in the best quality that actually exists. Never upscales.
-- Scans webpages and downloads selected images one by one or as a ZIP.
-- Captures screenshots (Visible, Area, Element, Full page) with a built-in editor.
-- Converts images while saving: PNG, JPG, WebP, AVIF, GIF, SVG, BMP.
-- Interface in 21 locales covering 19 languages, including right-to-left Arabic.
+### Invoice generator
 
-</td>
-<td width="50%" valign="top">
+A free, browser-based invoice generator, currently in active development. Invoices are created and downloaded as PDF entirely in the browser, with no account.
 
-**Principles**
-
-- Simple, practical workflows.
-- No account required.
-- Privacy-conscious design: everything runs locally, no tracking.
-- Free and open source (GPL-3.0).
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/stillware/ImgFetch"><img src="assets/btn-github.svg" height="44" alt="View ImgFetch on GitHub"></a>
-
-<br>
-
-<a href="https://stillware.github.io/ImgFetch/">Landing page</a> &nbsp;·&nbsp;
-<a href="https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea">Edge Add-ons</a> &nbsp;·&nbsp;
-<a href="https://github.com/stillware/ImgFetch/releases">Releases</a>
-
-<sub>Published under <a href="https://github.com/stillware">Stillware</a>, my open-source organization. ImgFetch is live on Microsoft Edge Add-ons and GitHub Releases; Chrome installs from the GitHub release package for now.</sub>
-
-<sub>I'll add more projects as they reach a useful, documented release.</sub>
-
-</div>
+| | |
+|:--|:--|
+| **Role** | Design and development |
+| **Status** | In development, live preview available |
+| **Links** | [Live preview](https://invoicegenerator.umrcode.workers.dev) · [Source code](https://github.com/umr-x/InvoiceGenerator) |
 
 ---
 
-## Focus
+## 03 — How I work
 
-| Area | Where I am | Next step |
-|:--|:--|:--|
-| **C++** | Fundamentals and OOP. Comfortable with the basics. | Reach intermediate level with DSA practice. |
-| **Python** | Core syntax. My entry point into AI and ML. | Problem solving and small ML experiments. |
-| **AI and ML** | Learning the fundamentals. | Build small, working projects. |
-| **Browser tools** | Building extensions with AI-assisted development (Claude, Antigravity), while understanding the decisions behind the code. | Better docs, usability, and code quality. |
-
----
-
-## How I work
-
-<div align="center">
-<img src="assets/how-i-work.svg" width="100%" alt="How I work: Learn, Build, Share, Improve">
-</div>
+1. **Work starts as an issue.** The problem is written down before the code is.
+2. **Changes go through a branch and a pull request.** Nothing lands on the main branch unreviewed, including my own work.
+3. **Testing comes before release.** A feature is not done because it works once on my machine.
+4. **Documentation ships with the code.** If a change needs explaining, the explanation is part of the change.
+5. **Permissions are earned, not assumed.** Software should ask only for what a feature truly needs, at the moment it needs it.
 
 ---
 
-<div align="center">
+## 04 — Toolkit
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer-dark.svg" alt="" width="100%">
-</picture>
+**Languages:** C++, Python, JavaScript
+**Web:** HTML, CSS, Node.js
+**Tools:** Git, GitHub, VS Code
 
-<sub>Learn deliberately. Build practically. Improve continuously.</sub>
+---
 
-</div>
+## 05 — Background
+
+Software Engineering undergraduate at Government College University Faisalabad. My foundation is C++ and object-oriented programming, studied properly rather than skimmed. Alongside coursework I am learning how AI, machine learning and automation fit into real tools, the kind people use every day, not demos.
+
+---
+
+[Email](mailto:umarxdev@outlook.com) · [LinkedIn](https://www.linkedin.com/in/umrx) · [Stillware](https://github.com/stillware)
